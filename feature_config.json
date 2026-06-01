@@ -1,0 +1,24 @@
+{
+  "label_col": "isFraud",
+  "time_col": "step",
+  "amount_col": "amount",
+  "type_col": "transactionType",
+  "numeric_features": [
+    "amount",
+    "log_amount",
+    "oldBalInitiator",
+    "newBalInitiator",
+    "oldBalRecipient",
+    "newBalRecipient",
+    "delta_initiator",
+    "delta_recipient",
+    "initiator_txn_count",
+    "recipient_txn_count",
+    "initiator_unique_recipients",
+    "recipient_unique_initiators",
+    "pair_txn_count"
+  ],
+  "categorical_features": [
+    "transactionType"
+  ]
+}

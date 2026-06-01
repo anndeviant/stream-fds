@@ -1,0 +1,25 @@
+# Dataset files
+MoMTSim_20240722202413_1000_dataset.csv
+train_split.csv
+test_split.csv
+
+# Generated model artifacts
+*.joblib
+*.pkl
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment
+.env
+.venv/
+venv/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
